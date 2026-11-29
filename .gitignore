@@ -1,0 +1,14 @@
+# Credenciales y archivos privados
+*.key
+*.secret
+config.h
+credentials.h
+
+# Archivos de compilación de Arduino
+build/
+*.elf
+*.bin
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
